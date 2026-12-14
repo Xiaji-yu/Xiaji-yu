@@ -15,7 +15,7 @@
 
 ## 最近
 
-- 在写 **[agent-demo](https://github.com/Xiaji-yu/agent-demo)** —— 自托管的 QQ 智能体，核心与协议层解耦
+- 在写 **[YunBot](https://github.com/Xiaji-yu/YunBot)** —— 自托管的 QQ 智能体，核心与协议层解耦
 - 在维护 **[xiaji-home](https://github.com/Xiaji-yu/xiaji-home)** —— 个人主页，零图片素材
 - 在试 **[dsh-Go](https://github.com/Xiaji-yu/dsh-Go)** —— 把 DeepSeek Harness 装进手机
 
@@ -23,7 +23,7 @@
 
 ## 项目
 
-### [agent-demo](https://github.com/Xiaji-yu/agent-demo) · 自托管的 QQ 智能体
+### [YunBot](https://github.com/Xiaji-yu/YunBot) · 自托管的 QQ 智能体
 
 NoneBot2 只当消息通道，核心 `agentcore` 是纯 Python 包，不感知 QQ——将来想拆成 HTTP 服务，只换壳，不动核心。
 
